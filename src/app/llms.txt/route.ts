@@ -27,14 +27,14 @@ export function GET(): Response {
 > Science major at Ashoka University. His research interests
 > include machine learning, optimisation, and applied probability.
 
-Rushil works at the Safexpress Centre for Data, Learning and
-Decision Sciences (SCDLDS) at Ashoka University with Professor
-Sandeep Juneja. In summer 2026, he visited Professor Peter Glynn
+Rushil is a senior at Ashoka University and works at the
+Safexpress Centre for Data, Learning and Decision Sciences (SCDLDS)
+with Professor Sandeep Juneja. In summer 2026, he visited Professor Peter Glynn
 at Stanford University. Previously, he worked on the platforms
 team at Sarvam AI from 2024 to 2025.
 
-Outside research, he enjoys playing squash and learning new things,
-usually with coffee nearby.
+Outside research, he really enjoys making pour overs and playing
+squash.
 
 Publication entries distinguish preprints from conference papers.
 Blog posts describe experiences at their publication dates and

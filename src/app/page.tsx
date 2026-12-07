@@ -6,6 +6,7 @@ import SchemaData from '@/components/SchemaData';
 import { socialLinks, absoluteUrl, personId, siteId, siteTitle, siteDescription, siteUrl } from '@/lib/constants';
 import Link from 'next/link';
 import { FaArrowRight, FaGithub, FaLinkedin } from 'react-icons/fa';
+import { FaXTwitter } from 'react-icons/fa6';
 import { SiGooglescholar } from 'react-icons/si';
 import { MdOutlineContactPage } from 'react-icons/md';
 
@@ -36,7 +37,7 @@ export default async function Home(): Promise<React.JSX.Element> {
       parentOrganization: { '@type': 'CollegeOrUniversity', name: 'Ashoka University' }
     },
     image: absoluteUrl('/img/profile_pic.webp'),
-    sameAs: [socialLinks.scholar, socialLinks.github, socialLinks.linkedin]
+    sameAs: [socialLinks.scholar, socialLinks.github, socialLinks.linkedin, socialLinks.twitter]
   };
 
   return (
@@ -91,6 +92,15 @@ export default async function Home(): Promise<React.JSX.Element> {
                 aria-label="LinkedIn Profile"
               >
                 <FaLinkedin size={20} className="text-text-secondary group-hover:text-white" />
+              </a>
+              <a
+                href={socialLinks.twitter}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="p-2 rounded-full bg-background-paper hover:bg-primary-main/90 transition-colors duration-300 group"
+                aria-label="X (Twitter) Profile"
+              >
+                <FaXTwitter size={20} className="text-text-secondary group-hover:text-white" />
               </a>
               {/* A plain anchor: next/link would prefetch the whole PDF on every homepage visit. */}
               <a
