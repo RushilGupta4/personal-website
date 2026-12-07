@@ -10,8 +10,8 @@ export const baseUrl = 'https://rushilgupta.in';
 export const siteUrl = new URL(baseUrl).href;
 export const siteId = `${siteUrl}#website`;
 export const personId = `${siteUrl}#person`;
-export const siteTitle = 'Rushil Gupta | SCDLDS, Ashoka University';
-export const siteDescription = 'Rushil Gupta works at SCDLDS, Ashoka University, with research interests in machine learning, optimisation, and applied probability.';
+export const siteTitle = 'Rushil Gupta';
+export const siteDescription = 'Rushil Gupta is a senior at Ashoka University, with research interests in machine learning, optimisation, and applied probability.';
 
 export function absoluteUrl(path = '/'): string {
   return new URL(path, siteUrl).href;
@@ -22,6 +22,7 @@ export const socialLinks = {
   scholar: 'https://scholar.google.com/citations?user=yn5rnr4AAAAJ&hl=en',
   linkedin: 'https://www.linkedin.com/in/rushilgupta4',
   github: 'https://github.com/RushilGupta4',
+  twitter: 'https://x.com/GuptaRushil4',
   email: 'mailto:rushilgupta4@gmail.com'
 };
 

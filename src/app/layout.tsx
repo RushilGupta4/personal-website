@@ -12,7 +12,7 @@ import Footer from '@/components/Footer';
 const SITE_TITLE = siteTitle;
 const SITE_DESCRIPTION = siteDescription;
 const KEYWORDS =
-  'Rushil Gupta, ML research, Applied Probability, Cryptography, software developer, computer science, Ashoka University, web development, portfolio, coding, programming';
+  'Rushil Gupta, Machine Learning, Artificial Intelligence, AI, Reinforcement Learning, Online Learning, Mathematics, Applied Probability, Optimisation, Decision Making Under Uncertainty, Monte Carlo Simulation, Cryptography, Computer Science, Ashoka University, Coffee, Squash';
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),

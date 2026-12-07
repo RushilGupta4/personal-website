@@ -34,5 +34,5 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
-# claude code worktrees
-.claude/worktrees/
+# claude code (local settings, dev server config and worktrees)
+.claude/
