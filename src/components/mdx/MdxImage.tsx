@@ -5,13 +5,13 @@ type Dimensions = { width: number; height: number };
 
 // MDX image sources are authored in-repo. Keeping dimensions alongside the
 // renderer lets the browser reserve space before an image loads, while
-// next/image serves responsive renditions instead of the original JPEG.
+// next/image serves responsive renditions instead of the original file.
 const dimensionsBySource: Record<string, Dimensions> = {
-  '/blogs/first-month-at-ashoka/ashoka-at-night.jpeg': { width: 1280, height: 960 },
-  '/blogs/first-month-at-ashoka/ganesh-chaturthi-ashoka.jpeg': { width: 1600, height: 960 },
-  '/blogs/my-first-internship/rain-at-ashoka.jpeg': { width: 960, height: 1213 },
-  '/blogs/racquet-sports-league/toofan-express-owners.JPG': { width: 1600, height: 1200 },
-  '/blogs/the-journey-of-this-website/coding-the-website.jpeg': { width: 4032, height: 2864 }
+  '/blogs/first-month-at-ashoka/ashoka-at-night.webp': { width: 1280, height: 960 },
+  '/blogs/first-month-at-ashoka/ganesh-chaturthi-ashoka.webp': { width: 1600, height: 960 },
+  '/blogs/my-first-internship/rain-at-ashoka.webp': { width: 960, height: 1213 },
+  '/blogs/racquet-sports-league/toofan-express-owners.webp': { width: 1600, height: 1200 },
+  '/blogs/the-journey-of-this-website/coding-the-website.webp': { width: 1600, height: 1137 }
 };
 
 type MdxImageProps = ComponentProps<'img'>;

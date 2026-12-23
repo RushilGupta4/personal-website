@@ -33,8 +33,13 @@ with Professor Sandeep Juneja. In summer 2026, he visited Professor Peter Glynn
 at Stanford University. Previously, he worked on the platforms
 team at Sarvam AI from 2024 to 2025.
 
-Outside research, he really enjoys making pour overs and playing
-squash.
+He is currently interested in the intersection of machine learning
+and operations research: using operations research methods to make
+ML models more efficient, and using ML models to improve
+decision-making.
+
+Outside research, he really enjoys making different types of coffee,
+playing squash, and going for walks.
 
 Publication entries distinguish preprints from conference papers.
 Blog posts describe experiences at their publication dates and
@@ -43,7 +48,7 @@ may not reflect current affiliations.
 ## Main pages
 
 - [About Rushil](${absoluteUrl('/')}): Current biography and profile links.
-- [Publications](${absoluteUrl('/publications')}): Research papers, authors, summaries, venues, and source links.
+- [Publications](${absoluteUrl('/publications')}): Research papers, authors, venues, and source links.
 - [Teaching](${absoluteUrl('/teaching')}): Teaching assistant roles at Ashoka University and lecture materials.
 - [Résumé](${absoluteUrl('/resume.pdf')}): Education, research, and professional experience.
 

@@ -30,7 +30,8 @@ export const getPostBySlug = async (slug: string, directory: string): Promise<{ 
       blockJS: false,
       blockDangerousJS: true
     },
-    components: { BlogInfo, img: MdxImage }
+    // `img` covers markdown images only; JSX in the posts has to use <MdxImage> by name.
+    components: { BlogInfo, MdxImage, img: MdxImage }
   });
 
   if (frontmatter.hasOwnProperty('published')) {

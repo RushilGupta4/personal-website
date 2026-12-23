@@ -2,7 +2,7 @@ import './globals.scss';
 import { Analytics } from '@vercel/analytics/next';
 import { SpeedInsights } from '@vercel/speed-insights/next';
 import { baseUrl, siteTitle, siteDescription, siteUrl } from '@/lib/constants';
-import { roboto } from '@/lib/fonts';
+import { plexSans, plexSerif } from '@/lib/fonts';
 import { DEFAULT_THEME, THEMES, THEME_ATTRIBUTE, THEME_STORAGE_KEY, palettes, themeVarsCss } from '@/lib/theme';
 import type { Metadata, Viewport } from 'next';
 import NavBar from '@/components/Navbar';
@@ -71,13 +71,13 @@ const themeInitScript = `(function(){try{var t=localStorage.getItem(${JSON.strin
 
 export default function RootLayout({ children }: RootLayoutProps): React.JSX.Element {
   return (
-    <html lang="en" data-theme={DEFAULT_THEME} suppressHydrationWarning className="h-full bg-background-dark sm:bg-background-light">
+    <html lang="en" data-theme={DEFAULT_THEME} suppressHydrationWarning className={`${plexSans.variable} ${plexSerif.variable} h-full bg-background-dark sm:bg-background-light`}>
       <head>
         <link rel="describedby" href="/llms.txt" type="text/plain" />
         <style dangerouslySetInnerHTML={{ __html: themeVarsCss }} />
         <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
       </head>
-      <body className={`${roboto.className} h-full text-text-primary mx-auto overflow-x-hidden flex flex-col justify-between`}>
+      <body className="font-sans h-full text-text-primary mx-auto overflow-x-hidden flex flex-col justify-between">
         <div className="w-full max-w-[960px] mx-auto">
           <NavBar />
           <div className="px-4 sm:px-8">{children}</div>

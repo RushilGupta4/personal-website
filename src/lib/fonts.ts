@@ -1,6 +1,14 @@
-import { Roboto } from 'next/font/google';
+import { IBM_Plex_Sans, IBM_Plex_Serif } from 'next/font/google';
 
-export const roboto = Roboto({
+/** Body text, and the names of papers, courses and posts. */
+export const plexSans = IBM_Plex_Sans({
   subsets: ['latin'],
-  weight: ['400', '500', '700']
+  variable: '--font-sans'
+});
+
+/** Page titles and section headings only. */
+export const plexSerif = IBM_Plex_Serif({
+  subsets: ['latin'],
+  weight: '600',
+  variable: '--font-serif'
 });

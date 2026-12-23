@@ -11,6 +11,8 @@ export interface Venue {
   /** Display name, e.g. "AISTATS 2026" or "arXiv". */
   name: string;
   type: VenueType;
+  /** How it was presented. Shown in brackets after the venue name. */
+  format?: 'Poster' | 'Spotlight' | 'Oral';
   /** This version of the paper, e.g. its OpenReview, PMLR or arXiv page. The tag links here. */
   paper: string;
 }
@@ -22,7 +24,7 @@ export interface Publication {
   /** 1-12 */
   month: number;
   year: number;
-  /** One or two lines. */
+  /** One sentence. Not shown on the page; used in the structured data for search engines. */
   description: string;
   /** Concise description for the llms.txt directory, following the venue/date. */
   directorySummary?: string;
@@ -43,34 +45,53 @@ const publications: Publication[] = [
     month: 9,
     year: 2026,
     description:
-      'A path-splitting method for estimating the terminal distribution of an SDE. We characterise the limiting errors and derive a splitting rule that cuts error by 12–26% over i.i.d. sampling at equal compute, including on image diffusion models.',
+      'Path splitting to estimate the terminal distribution of an SDE, cutting error by 12–26% at equal compute.',
     venues: [
-      { name: 'MLxOR @ NeurIPS 2026', type: 'workshop', paper: 'https://neurips.cc/virtual/2026/loc/atlanta/171808' },
+      { name: 'MLxOR @ NeurIPS 2026', type: 'workshop', format: 'Poster', paper: 'https://neurips.cc/virtual/2026/loc/atlanta/171808' },
       { name: 'arXiv', type: 'preprint', paper: 'https://arxiv.org/abs/2609.12513' }
     ],
     presentation: '/research/splitting/scdlds-talk.pdf'
   },
   {
-    title: 'Fundamental limits for weighted empirical approximations of tilted distributions',
-    directorySummary: 'on the accuracy of self-normalized importance sampling.',
+    title: 'Fundamental Limits for Weighted Empirical Approximations of Exponentially Tilted Distributions',
+    directorySummary: 'on how accurately a distribution can be exponentially tilted using only samples from it.',
     authors: [
       'Sarvesh Ravichandran Iyer',
       'Himadri Mandal',
       'Dhruman Gupta',
       'Rushil Gupta',
-      'Agniv Bandhyopadhyay',
+      'Agniv Bandyopadhyay',
       'Achal Bassamboo',
-      'Varun Gupta',
-      'Sandeep Juneja'
+      'Sandeep Kumar Juneja',
+      'Varun Gupta'
     ],
-    month: 12,
-    year: 2025,
+    month: 8,
+    year: 2026,
     description:
-      'A sharp characterisation of how accurately a self-normalized importance sampler can approximate a tilted distribution from samples of the base distribution alone. Bounded random vectors need polynomially many samples in the tilt amount; unbounded ones need super-polynomially many.',
+      'A sharp characterisation of how far a distribution can be accurately tilted given a number of samples: hard for unbounded distributions, but much cheaper for bounded ones.',
     venues: [
-      { name: 'AISTATS 2026', type: 'conference', paper: 'https://proceedings.mlr.press/v300/iyer26a.html' },
+      { name: 'AISTATS 2026', type: 'conference', format: 'Poster', paper: 'https://proceedings.mlr.press/v300/iyer26a.html' },
       { name: 'arXiv', type: 'preprint', paper: 'https://arxiv.org/abs/2512.23979' }
     ]
+  },
+  {
+    title: 'AdaWeather: Adaptively Mixing Probabilistic Weather Forecasts with Logarithmic Regret',
+    directorySummary: 'on adaptively combining probabilistic weather forecasts, with logarithmic regret against the best static mixture.',
+    authors: [
+      'Saptarishi Dhanuka',
+      'Sarvesh Iyer',
+      'Manmeet Singh',
+      'Mihir More',
+      'Rushil Gupta',
+      'Dhruman Gupta',
+      'Parthasarathi Mukhopadhyay',
+      'Sandeep Juneja'
+    ],
+    month: 6,
+    year: 2026,
+    description:
+      'An adaptive way to combine probabilistic weather forecasts, with logarithmic regret against the best static mixture of forecasters in hindsight.',
+    venues: [{ name: 'arXiv', type: 'preprint', paper: 'https://arxiv.org/abs/2606.02663' }]
   }
 ];
 
