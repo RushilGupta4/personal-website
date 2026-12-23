@@ -52,10 +52,10 @@ const PublicationsPage = () => {
   return (
     <BasePage
       title={`Publications`}
-      description={`Research papers and preprints I have contributed to, spanning machine learning, optimisation and applied probability.`}
+      description={`Research papers and preprints I have contributed to.`}
     >
       <SchemaData data={jsonLd} />
-      <div className="mx-auto">
+      <div className="space-y-10">
         {sorted.map(publication => (
           <PublicationEntry key={primaryUrl(publication)} data={publication} />
         ))}

@@ -27,17 +27,9 @@ const BasePage = ({ title, description, children, jsonLd }: BasePageProps): Reac
       {jsonLd && <SchemaData data={jsonLd} />}
 
       <div className="py-8 md:py-12">
-        <div className="mb-8 md:mb-12 animate-fade-in">
-          {/* Header */}
-          <div className="mb-6 md:mb-10">
-            <h1 className="text-center text-4xl sm:text-5xl md:text-6xl font-bold leading-tight text-text-primary">
-              {title}
-            </h1>
-
-            {description && (
-              <p className="text-center mt-6 mx-auto max-w-3xl text-text-secondary font-normal text-base md:text-lg opacity-90">{description}</p>
-            )}
-          </div>
+        <div className="mb-8 md:mb-10 animate-fade-in">
+          <h1 className="text-3xl md:text-4xl font-semibold leading-tight text-text-primary">{title}</h1>
+          {description && <p className="mt-3 text-base md:text-lg leading-relaxed text-text-secondary">{description}</p>}
         </div>
 
         <div className="animate-slide-up">{children}</div>

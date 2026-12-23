@@ -14,6 +14,12 @@
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
   }
+
+  /* Page titles, and headings inside blog posts */
+  h1,
+  .prose :is(h1, h2, h3) {
+    @apply font-serif font-semibold;
+  }
 }
 
 @layer components {

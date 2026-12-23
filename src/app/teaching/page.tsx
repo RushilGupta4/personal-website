@@ -47,10 +47,10 @@ const TeachingPage = () => {
   return (
     <BasePage
       title={`Teaching`}
-      description={`These are the courses I have been a teaching assistant for. I was fortunate to give some lectures too!`}
+      description={`Courses I have been a teaching assistant for at Ashoka University, including some lectures I gave.`}
     >
       <SchemaData data={jsonLd} />
-      <div className="mx-auto">
+      <div className="space-y-8">
         {sorted.map(course => (
           <TeachingEntry key={`${course.code}-${course.termSeason}-${course.termYear}`} data={course} />
         ))}

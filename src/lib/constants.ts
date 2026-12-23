@@ -36,7 +36,7 @@ export interface NavRoute {
 // Main navigation routes
 export const NAVIGATION_ROUTES: NavRoute[] = [
   { name: 'Home', path: '/', exact: true },
-  { name: 'Blogs', path: '/blogs' },
   { name: 'Publications', path: '/publications' },
-  { name: 'Teaching', path: '/teaching' }
+  { name: 'Teaching', path: '/teaching' },
+  { name: 'Blogs', path: '/blogs' }
 ];
